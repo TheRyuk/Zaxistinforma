@@ -1,0 +1,57 @@
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.csprojResolveAssemblyReference.cache
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.Cache
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Documents\Visual Studio 2013\Projects\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.csprojResolveAssemblyReference.cache
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+C:\Users\Игорь\Desktop\protect_inf_LR1\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.Cache
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csprojResolveAssemblyReference.cache
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+C:\Users\Игорь\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.Cache
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.AssemblyReference.cache
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.cache
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.CoreCompileInputs.cache
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+C:\Users\Dmytro\Desktop\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.AssemblyReference.cache
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.cache
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.CoreCompileInputs.cache
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+D:\НАФТА\3_СЕМЕСТР\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe.config
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.exe
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\bin\Debug\protect_inf_LR1.pdb
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.AssemblyReference.cache
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Form1.resources
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.Properties.Resources.resources
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.GenerateResource.cache
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.csproj.CoreCompileInputs.cache
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.exe
+D:\Універ\4 курс\ЗАХИСТ ІНФОРМАЦІЇ У КОМП`ЮТЕРНИХ СИСТЕМАХ\DES\protect_inf_LR1\obj\Debug\protect_inf_LR1.pdb
